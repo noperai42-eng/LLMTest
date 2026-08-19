@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.aider*
+.aider.tags.cache.v4/
+results/**
+!results/.gitkeep
+logs/
+*.png
+.env
+config.yaml
+.python-version

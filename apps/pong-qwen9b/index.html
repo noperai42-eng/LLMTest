@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Pong (Qwen 3.8 9B)</title>
+  <style>
+    body { margin: 0; overflow: hidden; }
+    #score-overlay {
+      position: absolute; top: 10px; left: 50%; transform: translateX(-50%);
+      font-family: monospace; font-size: 48px; color: white; text-shadow: 2px 2px 4px black;
+      pointer-events: none; user-select: none;
+    }
+    #win-overlay {
+      position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      display: flex; align-items: center; justify-content: center;
+      font-family: monospace; font-size: 72px; color: white; text-shadow: 3px 3px 6px black;
+      background: rgba(0,0,0,0.5); opacity: 0; transition: opacity 0.3s; pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="score-overlay">0 - 0</div>
+  <div id="win-overlay"></div>
+  <script type="module">
+    import { start } from './game.js';
+    start();
+  </script>
+</body>
+</html>

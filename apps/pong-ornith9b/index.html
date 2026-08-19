@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Pong (Ornith 1.5 9B)</title>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js"
+      }
+    }
+  </script>
+  <style>
+    body { margin: 0; overflow: hidden; }
+    #overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      color: #fff;
+      font-family: sans-serif;
+      font-size: 48px;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="overlay"></div>
+  <script type="module">
+    import * as THREE from './vendor/three.module.js';
+    import { start } from './game.js';
+    start();
+  </script>
+</body>
+</html>
