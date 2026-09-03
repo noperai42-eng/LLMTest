@@ -1,8 +1,11 @@
-# Copy to config.yaml and point the model names at tags your local Ollama serves.
-# One model resident at a time. The graph unloads between builders.
+# Copy to config.yaml and point the model names at tags your local Ollama serves
+# (`ollama list`). One model resident at a time. The graph unloads between builders.
+#
+# The tags below are public-library examples, not a required lineup.
+# Do not commit config.yaml (it is gitignored).
 
 ollama_host: http://127.0.0.1:11434
-review_model: qwen3.8-27b-iq2
+review_model: qwen2.5-coder:32b
 review_num_ctx: 16384
 review_num_predict: 768
 fix_turns: 1
@@ -13,16 +16,16 @@ aider_timeout: 900
 apps:
   qwen:
     dir: apps/pong-qwen9b
-    model: qwen3.8-9b-long
-    aider_model: ollama_chat/qwen3.8-9b-long
+    model: qwen2.5-coder:7b
+    aider_model: ollama_chat/qwen2.5-coder:7b
     label: Qwen
   ornith:
     dir: apps/pong-ornith9b
-    model: ornith-1.5:9b
-    aider_model: ollama_chat/ornith-1.5:9b
+    model: llama3.1:8b
+    aider_model: ollama_chat/llama3.1:8b
     label: Ornith
   iq2:
     dir: apps/pong-iq227b
-    model: qwen3.8-27b-iq2
-    aider_model: ollama_chat/qwen3.8-27b-iq2
+    model: qwen2.5-coder:32b
+    aider_model: ollama_chat/qwen2.5-coder:32b
     label: IQ2

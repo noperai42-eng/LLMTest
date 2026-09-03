@@ -9,5 +9,8 @@ results/**
 logs/
 *.png
 .env
+.env.*
+# Local machine config (Ollama tags, host). Commit config.example.yaml only.
 config.yaml
 .python-version
+
